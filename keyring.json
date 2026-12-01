@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "revisione": 28,
-  "aggiornato": "2026-11-25T00:08:20.827Z",
+  "revisione": 29,
+  "aggiornato": "2026-12-01T12:35:55.731Z",
   "kdf": {
     "nome": "PBKDF2-SHA256",
     "iterazioni": 600000
@@ -189,6 +189,21 @@
       "custodia": {
         "iv": "y+TUWzHjBqG6O0oo",
         "ct": "ze5WmmIp1G1/vtoN/wANUB55/Wm7mIbXtkHARtGvpixzfOLo118n6AXN9IVap6S2"
+      }
+    },
+    "3135f99bd53e4db98bbf0f255de2ebaae6b1c382f716057cc660976606d84b83": {
+      "salt": "LPLylTIfRtP6z/4VP33UbQ==",
+      "chiave": {
+        "iv": "Y3Rl1brM3lHduLbm",
+        "ct": "aahBr9ruomuqi+Iz4WbPrLeKr/G2OuyeOGmWfjxF8jkm43iDR/JhcRhfa1tX1vbX"
+      },
+      "accesso": {
+        "iv": "Zh1GcPdnJKcgWX+1",
+        "ct": "ikeSTb//zct5WKgXeo7ZLMVE8b+DNUzx1LNUBYic/oO+UVOxkFAjt2aAxTJocRueifgvdtUhaTAiO/lkQ+ZsKOVPifA="
+      },
+      "custodia": {
+        "iv": "tOtiQQaKzwEVBVvw",
+        "ct": "YpUDvQaIQ1Szuj1Q2sAmhZloQeTkncCyNu1L9txa+YiV+3a0WCN5ohg99tQPrKaJ"
       }
     }
   }
